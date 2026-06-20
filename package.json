@@ -1,0 +1,18 @@
+{
+  "name": "xilo-ai",
+  "version": "1.2.1",
+  "description": "XILO AI Chat Interface using Mistral API",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "cheerio": "^1.2.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "express": "^4.18.2",
+    "localtunnel": "^2.0.2",
+    "node-fetch": "^2.7.0"
+  }
+}
